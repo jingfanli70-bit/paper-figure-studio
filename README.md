@@ -1,2 +1,24 @@
-# paper-figure-studio
-A research figure design skill with paper references, reproducible plots, and panel-level revision checks.
+# Paper Figure Studio · 科研制图工作室
+
+从研究数据和已发表论文出发，制作可复现、可编辑的科研图。适用于统计图、地图、多面板组合和技术路线图。
+
+[下载最新发行版](https://github.com/jingfanli70-bit/paper-figure-studio/releases/latest) · 在 **Assets** 中选择名称以 `paper-figure-studio-v` 开头的 ZIP 安装包。
+
+## 让 AI 帮你安装
+
+把下面这段话交给有本机终端权限的 AI。
+
+> 请帮我安装 Paper Figure Studio。打开 https://github.com/jingfanli70-bit/paper-figure-studio/releases/latest ，下载 Assets 中的版本安装包，核对发布页提供的 SHA-256。解压后阅读 README，运行 bootstrap.py 的帮助与环境诊断，根据我的用途选择基础绘图环境或地图环境。使用独立环境，将私人图库保存在公开仓库之外。安装后请实际运行论文图卡质检，告诉我本机图库入口、已经验证的工具，以及怎样开始第一次选图。
+
+## 如何出第一张图
+
+1. 提供研究问题、样表和想展示的内容。Skill 先核对单位、分析范围和可用字段。
+2. 按论文、具体图号和表达目的检索。你可以选一张作参考，也可以指定用 A 的时序、B 的地图剖面。
+3. 用自己的数据生成基准图，与参考面板并排核对布局、图例和标注，再进行个性化修改。
+4. 核对样本数、统计含义、字体和导出效果。展示版可以只改指定面板，并记录所用数据子集。
+
+**试用示例**　“我有三组情景数据，想同时展示时间变化与空间差异。请先找三篇已发表论文的具体图，告诉我图号和各自适合借鉴的地方，等我选好再画。”
+
+## 参考图库
+
+论文库可按论文与表达目的检索，例如空间分布、时间变化、组间差异和模型验证。图卡指向论文原图或期刊原页，随包缩略图附出处与许可。自己的往期成果、未公开图件与项目记录放在本机私人图库。
