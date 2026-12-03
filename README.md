@@ -6,9 +6,11 @@
 
 ## 让 AI 帮你安装
 
-把下面这段话交给有本机终端权限的 AI。
+把这段话复制给能使用本机终端的 AI 即可。
 
-> 请帮我安装 Paper Figure Studio。打开 https://github.com/jingfanli70-bit/paper-figure-studio/releases/latest ，下载 Assets 中的版本安装包，核对发布页提供的 SHA-256。解压后阅读 README，运行 bootstrap.py 的帮助与环境诊断，根据我的用途选择基础绘图环境或地图环境。使用独立环境，将私人图库保存在公开仓库之外。安装后请实际运行论文图卡质检，告诉我本机图库入口、已经验证的工具，以及怎样开始第一次选图。
+> 请从 https://github.com/jingfanli70-bit/paper-figure-studio/releases/latest 帮我安装科研制图工作室。下载 Assets 里的正式版本 ZIP，核对发布页 SHA-256，按包内 README 配好独立的基础环境，并在当前 AI 中启用这个 Skill。安装后把实际生成的示例图、能力清单和本机图库入口给我。其他软件等我的任务需要时再接。
+
+如果已经确定要做地图，在末尾加一句「我也需要地图环境，请一起验证坐标转换」。首次试画使用随包生成的示例数据，可以在提供自己的研究数据之前完成。
 
 ## 如何出第一张图
 
